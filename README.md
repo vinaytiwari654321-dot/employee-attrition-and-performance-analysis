@@ -47,8 +47,8 @@ Provides a detailed employee-record view with fields such as department,job role
 
 ## Key Dashboard Metrics
 
-  Metric                     Dashboard value
-  ------------------------ -----------------
+  Metric                       Dashboard value
+  ------------------------   -----------------
   Total employees                      1,470
   Active employees                     1,233
   Attrition count                        237
@@ -122,7 +122,7 @@ employee-attrition-and-performance-analysis/
 B.Sc. Information Technology Student
 
 GitHub:
-[vinaytiwari654321-dot](https://github.com/vinaytiwari654321-dot/employee-attrition-and-performance-analysis)
+[vinaytiwari654321-dot/](https://github.com/vinaytiwari654321-dot/employee-attrition-and-performance-analysis)
 
 ## Disclaimer
 
